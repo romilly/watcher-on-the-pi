@@ -1,6 +1,8 @@
 # watcher-on-the-pi
 
-Code to capture free-to-air TV on the Rasbperry Pi.
+Code to capture free-to-air TV on the Raspberry Pi.
+
+No code yet; the Pi software is installed and works.
 
 ## Installation
 
